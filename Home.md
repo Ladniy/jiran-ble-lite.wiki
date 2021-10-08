@@ -19,10 +19,10 @@ Lite means using a less components as possible in order to make the keyboard che
 
 ## Renders
 
-<img src="https://i.imgur.com/qYwdl0R.png" data-canonical-src="Render" height="280"/>
+<img src="https://i.imgur.com/qYwdl0R.png"/>
 
-<img src="https://i.imgur.com/BeKI7LN.png" data-canonical-src="Render" height="280"/>
+<img src="https://i.imgur.com/BeKI7LN.png"/>
 
-<img src="https://i.imgur.com/piNeLiC.png" data-canonical-src="Render" height="280"/>
+<img src="https://i.imgur.com/piNeLiC.png"/>
 
-<img src="https://i.imgur.com/eoO7xZb.png" data-canonical-src="Render" height="280"/>
+<img src="https://i.imgur.com/eoO7xZb.png"/>
