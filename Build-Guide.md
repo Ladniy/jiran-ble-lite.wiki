@@ -18,8 +18,8 @@ Please read this page with particular attention!
 | Hotswap Sockets | 56  | SMD      | MX          | [3.40$ / 30](https://aliexpress.com/item/1005003166749340.html) |
 
 * Holyiot module have several verison:
- * [Unshielded version](https://aliexpress.ru/item/32868365660.html)
- * [Shielded version](https://aliexpress.com/item/32868002366.html)
+  * [Unshielded version](https://aliexpress.ru/item/32868365660.html)
+    * [Shielded version](https://aliexpress.com/item/32868002366.html)
 
 ## Batteries
 
