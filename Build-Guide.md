@@ -22,9 +22,23 @@ Please read this page with particular attention!
   * [Shielded version;](https://aliexpress.com/item/32868002366.html)
 * Instead of XC6220 LDO you can use [AP2112K](https://aliexpress.com/item/32884059737.html), it's more cheapear, but have leaks around 55uA vs 8uA at XC6220. Using AP2112K will cause more self-discharge of the battery, although in the case of Jiran BLE Lite this is not so bad;
 * Power switch also name as a PCM12, thats can help you to find them in other places;
-* In current BOM i placed link for new colored Kailh hotswap sockets, they more cheaper for now moment, but you can use any Kailh footprint friendly sockets;
+* In current BOM i placed link for new colored Kailh **MX** hotswap sockets, they more cheaper for now moment, but you can use any Kailh footprint friendly sockets;
 
 ## Batteries
+
+Jiran BLE Lite powered by 18650 rechargeable batteries. So you can pick **18650** battery with any capacity.
+
+ZMK firmware has a [power profiler](https://zmk.dev/power-profiler) calculator that allows you to find out the operating time on a single battery charge for both halves.
+
+<img src="https://i.imgur.com/bkRPatA.png"/>
+
+Jiran BLE Lite does not have a built-in battery charger, so you will need to buy an external charger. It can be any Li-ion charger.
+
+Using an external charger is necessary for faster charging (and for a smaller number of components in the scheme, of course). TP4054/MCP73831 built-in chargers will be able to charge a 2500mAh battery in about 5 hours, while the external charger in 2 - 3 hours.
+
+External Chargers (you can buy any charger, that supports 18650 batteries):
+* [XTAR VC2S](https://aliexpress.com/item/4001106789507.html)
+* [XTAR VC4S](https://aliexpress.com/item/33056703734.html)
 
 ## Case
 
