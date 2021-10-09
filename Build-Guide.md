@@ -27,3 +27,7 @@ Please read this page with particular attention!
 ## Batteries
 
 ## Case
+
+## References
+
+* https://github.com/joric/nrfmicro/wiki/Components
