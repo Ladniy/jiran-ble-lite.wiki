@@ -33,14 +33,18 @@ ZMK firmware has a [power profiler](https://zmk.dev/power-profiler) calculator t
 
 <img src="https://i.imgur.com/bkRPatA.png"/>
 
+### Charger
+
 Jiran BLE Lite does not have a built-in battery charger, so you will need to buy an external charger. It can be any Li-ion charger.
 
 Using an external charger is necessary for faster charging (and for a smaller number of components in the scheme, of course). TP4054/MCP73831 built-in chargers will be able to charge a 2500mAh battery in about 5 hours, while the external charger in 2 - 3 hours.
 
-External Chargers examples:
+External Charger examples:
 * [XTAR VC2S](https://aliexpress.com/item/4001106789507.html)
 * [XTAR VC4S](https://aliexpress.com/item/33056703734.html)
 * [Nitecore UMS4/UMS2](https://aliexpress.ru/item/32966860881.html)
+
+### Discharge protection
 
 **Please note that regular 18650 batteries do not have over discharge protection!**
 
@@ -48,16 +52,16 @@ Therefore, you have two options:
 
 * Charge a regular 18650 battery every 5 months (depends on the battery capacity, use the ZMK power profiler for calculate timing);
 
-* Use 18650 with discharge protection. Those batteries are about 5 mm longer and have a side wire (may be hidden).
+* Use 18650 with discharge protection. Those batteries are about 5 mm longer and have a side wire (may be hidden);
   * [LiitoKala NCR18650B](https://aliexpress.com/item/32807032859.html)
+
+### Wrap
 
 Also, for a more aesthetic look, you can use a special wrap for batteries.
 
-<img src="https://i.imgur.com/bkRPatA.png"/>
+<img src="https://i.imgur.com/Ii46mne.png"/>
 
 * https://aliexpress.com/item/33050930752.html
-
-### EDIT
 
 ## Case
 
