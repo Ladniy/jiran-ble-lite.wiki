@@ -16,6 +16,7 @@ Please read this page with particular attention!
 | Power Switch    | 2   | SMD      | MSK12C02    | [1.39$ / 50](https://aliexpress.com/item/32856542440.html)      |
 | Reset Switch    | 2   | SMD      | 5.2x5.2x1.5 | [0.64$ / 50](https://aliexpress.ru/item/32989610390.html)       |
 | Hotswap Sockets | 56  | SMD      | MX          | [3.40$ / 30](https://aliexpress.com/item/1005003166749340.html) |
+| Battery Holder  | 4   | THT      | 18650       | [1.49$ / 10](https://aliexpress.ru/item/4001056763718.html)     |
 
 * Holyiot module have several verison:
   * [Unshielded version;](https://aliexpress.ru/item/32868365660.html)
@@ -36,12 +37,30 @@ Jiran BLE Lite does not have a built-in battery charger, so you will need to buy
 
 Using an external charger is necessary for faster charging (and for a smaller number of components in the scheme, of course). TP4054/MCP73831 built-in chargers will be able to charge a 2500mAh battery in about 5 hours, while the external charger in 2 - 3 hours.
 
-External Chargers (you can buy any charger, that supports 18650 batteries):
+External Chargers examples:
 * [XTAR VC2S](https://aliexpress.com/item/4001106789507.html)
 * [XTAR VC4S](https://aliexpress.com/item/33056703734.html)
+* [Nitecore UMS4/UMS2](https://aliexpress.ru/item/32966860881.html)
+
+**Please note that regular 18650 batteries do not have over discharge protection!**
+
+Therefore, you have two options:
+
+* Charge a regular 18650 battery every 5 months (depends on the battery capacity, use the ZMK power profiler for calculate timing);
+
+* Use 18650 with discharge protection. Those batteries are about 5 mm longer and have a side wire (may be hidden).
+  * [LiitoKala NCR18650B](https://aliexpress.com/item/32807032859.html)
+
+Also, for a more aesthetic look, you can use a special wrap for batteries.
+
+<img src="https://i.imgur.com/bkRPatA.png"/>
+
+* https://aliexpress.com/item/33050930752.html
+
+### EDIT
 
 ## Case
 
 ## References
 
-* https://github.com/joric/nrfmicro/wiki/Components
+* https://github.com/joric/nrfmicro/wiki/ A lot of helpful information;
