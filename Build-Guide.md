@@ -13,8 +13,8 @@ Please read this page with particular attention!
 | P-MOSFET        | 2   | SOT-23   | AO3407      | [1.15$ / 50](https://www.aliexpress.com/item/32491247912.html)  |
 | VCC Regulator   | 2   | SOT-23-5 | XC6220      | [4.00$ / 30](https://aliexpress.ru/item/4000271612572.html)     |
 | USB Connector   | 2   | SMD      | 1.6mm       | [1.17$ / 10](https://aliexpress.com/item/32998900371.html)      |
-| Power Switch    | 2   | SMD      | MSK12C02    | [0.64$ / 50](https://aliexpress.ru/item/32989610390.html)       |
-| Reset Switch    | 2   | SMD      | 5.2x5.2x1.5 | [1.39$ / 50](https://aliexpress.com/item/32856542440.html)      |
+| Power Switch    | 2   | SMD      | MSK12C02    | [1.39$ / 50](https://aliexpress.com/item/32856542440.html)      |
+| Reset Switch    | 2   | SMD      | 5.2x5.2x1.5 | [0.64$ / 50](https://aliexpress.ru/item/32989610390.html)       |
 | Hotswap Sockets | 56  | SMD      | MX          | [3.40$ / 30](https://aliexpress.com/item/1005003166749340.html) |
 
 ## Batteries
