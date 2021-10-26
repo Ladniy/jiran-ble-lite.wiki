@@ -65,6 +65,10 @@ Also, for a more aesthetic look, you can use a special wrap for batteries.
 
 ## Case
 
+### Pinkyless Case
+
+![Pinkyless](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/case_pinkyless_explode.gif)
+
 ## References
 
 * https://github.com/joric/nrfmicro/wiki/ A lot of helpful information;
