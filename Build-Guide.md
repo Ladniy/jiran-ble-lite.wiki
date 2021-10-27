@@ -23,7 +23,7 @@ Please read this page with particular attention!
   * [Shielded version;](https://aliexpress.com/item/32868002366.html)
 * Instead of AP2112K VCC Regulator you can use [XC6220](https://aliexpress.ru/item/4000271612572.html). It's more expensive, but have leaks around 8uA vs 55uA at AP2112K. Using XC6220 will help save battery charge, but in the case of Jiran BLE Lite this not so important;
 * Power switch also name as a PCM12, thats can help you to find them in other places;
-* In current BOM i placed link for new colored Kailh **MX** hotswap sockets, they more cheaper for now moment, but you can use any Kailh footprint friendly sockets;
+* In current BOM i placed link for new colored Kailh **MX** hotswap sockets, they more cheaper for now moment, but you can use any Kailh **MX** footprint friendly sockets;
 
 ## Batteries
 
@@ -65,9 +65,17 @@ Also, for a more aesthetic look, you can use a special wrap for batteries.
 
 ## Case
 
-### Pinkyless Case
+### FR-4 Case
 
-![Pinkyless](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/case_pinkyless_explode.gif)
+
+
+### Acrylic Case 
+
+![Pinkyless](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_acrylic/explode_view.gif)
+
+### Acrylic Pinkyless Case
+
+![Pinkyless](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/explode_view.gif)
 
 ## References
 
