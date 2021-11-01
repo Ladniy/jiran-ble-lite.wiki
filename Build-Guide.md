@@ -89,6 +89,8 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
 ### Acrylic Case
 
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_acrylic/case_acrylic_opposite.png"/>
+
 | Part            | Size        | Length | Qty | Aliexpress                                                      |
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
 | Standoffs       | M2          | 6mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
@@ -102,6 +104,8 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 </details>
 
 ### Acrylic Pinkyless Case
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/case_pinkyless_acrylic_opposite.png"/>
 
 | Part            | Size        | Length | Qty | Aliexpress                                                      |
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
@@ -118,14 +122,13 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 * Additional:
   * Bumpones as legs: [black](https://aliexpress.com/item/32912066603.html) or [clear](https://aliexpress.com/item/32680543746.html)
 
-**Important information!**
-
-* Acrylic plate should be 3mm thick or more (5mm max.), otherwise there is a possibility of damage.
-* In case you decide to make a custom case, consider length of standoffs, it depends on the thickness of the plate:
-  * 1,5mm -- 8mm length;
-  * 3mm -- 6mm length;
-  * 5mm -- 4mm length;
-* Holes in PCB for standoffs have 4.4mm diameter, consider this too.
+* **Important information!**
+    * Acrylic plate should be 3mm thick or more (5mm max.), otherwise there is a possibility of damage.
+    * In case you decide to make a custom case, consider length of standoffs, it depends on the thickness of the plate:
+      * 1,5mm -- 8mm length;
+      * 3mm -- 6mm length;
+      * 5mm -- 4mm length;
+    * Holes in PCB for standoffs have 4.4mm diameter, consider this too.
 
 ## References
 
