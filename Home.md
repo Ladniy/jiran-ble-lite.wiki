@@ -19,10 +19,10 @@ Lite means using a less components as possible in order to make the keyboard che
 
 ## Renders
 
-<img src="https://i.imgur.com/qYwdl0R.png"/>
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/top_view.png"/>
 
-<img src="https://i.imgur.com/BeKI7LN.png"/>
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/bottom_view.png"/>
 
-<img src="https://i.imgur.com/piNeLiC.png"/>
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/top_view_components.png"/>
 
-<img src="https://i.imgur.com/eoO7xZb.png"/>
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/bottom_view_components.png"/>
