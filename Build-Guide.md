@@ -125,9 +125,9 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 * **Important information!**
     * Acrylic plate should be 3mm thick or more (5mm max.), otherwise there is a possibility of damage.
     * In case you decide to make a custom case, consider length of standoffs, it depends on the thickness of the plate:
-      * 1,5mm -- 8mm length;
-      * 3mm -- 6mm length;
-      * 5mm -- 4mm length;
+      * 1,5mm — 8mm length;
+      * 3mm — 6mm length;
+      * 5mm — 4mm length;
     * Holes in PCB for standoffs have 4.4mm diameter, consider this too.
 
 ## References
