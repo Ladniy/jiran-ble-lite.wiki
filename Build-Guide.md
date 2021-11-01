@@ -63,9 +63,22 @@ Also, for a more aesthetic look, you can use a special wrap for batteries.
 
 * https://aliexpress.com/item/33050930752.html
 
-## Case
+## Cases
+
+Standard assembly assumes use of FR-4 case (made of the same material used for PCB production).
+
+But you can assemble case with any other material, examples below.
 
 ### FR-4 Case
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_fr-4/case_fr-4_opposite.png"/>
+
+FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
+
+| Part            | Size        | Length | Qty | Aliexpress                                                      |
+| --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
+| Standoffs       | M2          | 8mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
+| Screws          | M2          | 6mm    | 16  | [1.14$ / 25](https://aliexpress.com/item/1005003106313122.html) |
 
 <details>
     <summary>Explode View (GIF)</summary>
@@ -74,7 +87,12 @@ Also, for a more aesthetic look, you can use a special wrap for batteries.
 
 </details>
 
-### Acrylic Case 
+### Acrylic Case
+
+| Part            | Size        | Length | Qty | Aliexpress                                                      |
+| --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
+| Standoffs       | M2          | 6mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
+| Screws          | M2          | 5mm    | 16  | [1.14$ / 25](https://aliexpress.com/item/1005003106313122.html) |
 
 <details>
     <summary>Explode View (GIF)</summary>
@@ -85,12 +103,29 @@ Also, for a more aesthetic look, you can use a special wrap for batteries.
 
 ### Acrylic Pinkyless Case
 
+| Part            | Size        | Length | Qty | Aliexpress                                                      |
+| --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
+| Standoffs       | M2          | 6mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
+| Screws          | M2          | 5mm    | 16  | [1.14$ / 25](https://aliexpress.com/item/1005003106313122.html) |
+
 <details>
     <summary>Explode View (GIF)</summary>
 
 ![Acrylic Pinkyless Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/explode_view.gif)
 
 </details>
+
+* Additional:
+  * Bumpones as legs: [black](https://aliexpress.com/item/32912066603.html) or [clear](https://aliexpress.com/item/32680543746.html)
+
+**Important information!**
+
+* Acrylic plate should be 3mm thick or more (5mm max.), otherwise there is a possibility of damage.
+* In case you decide to make a custom case, consider length of standoffs, it depends on the thickness of the plate:
+  * 1,5mm -- 8mm length;
+  * 3mm -- 6mm length;
+  * 5mm -- 4mm length;
+* Holes in PCB for standoffs have 4.4mm diameter, consider this too.
 
 ## References
 
