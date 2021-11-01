@@ -67,15 +67,30 @@ Also, for a more aesthetic look, you can use a special wrap for batteries.
 
 ### FR-4 Case
 
+<details>
+    <summary>Explode View (GIF)</summary>
 
+![FR-4 Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_fr-4/explode_view.gif)
+
+</details>
 
 ### Acrylic Case 
 
-![Pinkyless](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_acrylic/explode_view.gif)
+<details>
+    <summary>Explode View (GIF)</summary>
+
+![Acrylic Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_acrylic/explode_view.gif)
+
+</details>
 
 ### Acrylic Pinkyless Case
 
-![Pinkyless](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/explode_view.gif)
+<details>
+    <summary>Explode View (GIF)</summary>
+
+![Acrylic Pinkyless Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/explode_view.gif)
+
+</details>
 
 ## References
 
