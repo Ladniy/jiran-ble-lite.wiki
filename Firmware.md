@@ -45,7 +45,7 @@ Open JFlashLite, select NRF52840_XXAA if it doesn't
 
 <img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/firmware/jflashlite_first.png"/>
 
-Select bootlader and press Program Device, wait for flashing.
+Select bootloader and press Program Device, wait for flashing.
 
 That's it!
 
