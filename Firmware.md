@@ -1,1 +1,55 @@
-EDIT LATE
+## Flashing controller
+
+For this operation you need J-Link clone programmer, like this:
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/firmware/programmer.png"/>
+
+**[Aliexpress 5.49$](https://aliexpress.com/item/32669702891.html)**
+
+**All these steps need to be done with both controllers!**
+
+### Unlocking controller
+
+First of all download and install [SEGGER J-Link 6.70b](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
+
+* Connect programmer's pins (VCC, GND, SWC, SWD) to PCB's pins (same pins, marked by silkscreen);
+  * You can connect only SWC and SWD pins, in this case, power PCB via USB-C **(please, make sure that battery not installed and power switch in OFF positon)**.
+* Connect programmer to PC via USB cable;
+* Open JFlash
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/firmware/jflash_first.png"/>
+
+File --> New project
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/firmware/jflash_second.png"/>
+
+In dialoge windows choose **nRF52840_xxAA** target device
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/firmware/jflash_third.png"/>
+
+Option --> Project settings
+
+Set **SWD speed before init steps** to "Auto selection"
+
+Connect to controller: Target --> Connect (**make sure that connect between programmer and PCB is stable, hold wires tight in PCB!**)
+
+After succesfull connect: Target --> Disconnect
+
+### Bootloader
+
+Download standart [Adafruit nRF52 bootlader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex)
+
+Move bootlader hex file into root directory (as example: C: disk for windows)
+
+Open JFlashLite, select NRF52840_XXAA if it doesn't
+
+<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/firmware/jflashlite_first.png"/>
+
+Select bootlader and press Program Device, wait for flashing.
+
+That's it!
+
+### References
+
+[Joric's flashing instuction (a lot of variants)](https://github.com/joric/nrfmicro/wiki/Bootloader)
+[luantty2 flashing instruction](https://github.com/luantty2/nRF52840-instruction#%E6%A8%A1%E5%9D%97%E7%83%A7%E5%BD%95%E5%9B%BA%E4%BB%B6%E5%89%8D%E7%9A%84%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)
