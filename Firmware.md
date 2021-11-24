@@ -47,9 +47,21 @@ Open JFlashLite, select NRF52840_XXAA if it doesn't
 
 Select bootloader and press Program Device, wait for flashing.
 
-That's it!
+## Flashing Firmware
 
-### References
+After flashing controller you need to download ZMK firmware files:
+
+* [ZMK firmware](https://github.com/Ladniy/jiran-ble-lite/releases/tag/v1.1.1)
+
+Connect *only* left half PCB through USB Type-C, push reset button twice
+
+Move jiran_ble_lite_left.uf2 file into opened explorer window (just like moving files to a USB flash drive)
+
+Do same step with right halve (make sure, that you moving jiran_ble_right_left.uf2 file)
+
+After this you can freely connect your Jiran keyboard to PC!
+
+## References
 
 [Joric's flashing instuction (a lot of variants)](https://github.com/joric/nrfmicro/wiki/Bootloader)
 [luantty2 flashing instruction](https://github.com/luantty2/nRF52840-instruction#%E6%A8%A1%E5%9D%97%E7%83%A7%E5%BD%95%E5%9B%BA%E4%BB%B6%E5%89%8D%E7%9A%84%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)
