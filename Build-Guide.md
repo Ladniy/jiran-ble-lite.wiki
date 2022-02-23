@@ -71,7 +71,9 @@ But you can assemble case with any other material, examples below.
 
 ### FR-4 Case
 
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_fr-4/case_fr-4_opposite.png"/>
+![FR-4](https://i.imgur.com/3L7pVau.png)
+
+![FR-4 Animation](https://i.imgur.com/YmDZJmP.mp4)
 
 FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
@@ -79,13 +81,6 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
 | Standoffs       | M2          | 8mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
 | Screws          | M2          | 6mm    | 16  | [1.14$ / 25](https://aliexpress.com/item/1005003106313122.html) |
-
-<details>
-    <summary>Explode View (GIF)</summary>
-
-![FR-4 Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_fr-4/explode_view.gif)
-
-</details>
 
 ### Acrylic Case
 
