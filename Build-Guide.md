@@ -73,7 +73,7 @@ But you can assemble case with any other material, examples below.
 
 ![FR-4](https://i.imgur.com/3L7pVau.png)
 
-![FR-4 Animation](https://i.imgur.com/YmDZJmP.mp4)
+<img src='./misc/case_fr-4.gif'>
 
 FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
@@ -84,35 +84,25 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
 ### Acrylic Case
 
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_acrylic/case_acrylic_opposite.png"/>
+![Acrylic](https://i.imgur.com/jQzjYj8.png)
+
+<img src='./misc/case_acrylic.gif'>
 
 | Part            | Size        | Length | Qty | Aliexpress                                                      |
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
 | Standoffs       | M2          | 6mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
 | Screws          | M2          | 5mm    | 16  | [1.14$ / 25](https://aliexpress.com/item/1005003106313122.html) |
-
-<details>
-    <summary>Explode View (GIF)</summary>
-
-![Acrylic Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_acrylic/explode_view.gif)
-
-</details>
 
 ### Acrylic Pinkyless Case
 
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/case_pinkyless_acrylic_opposite.png"/>
+![Acrylic Pinkyless](https://i.imgur.com/48FTO3Z.png)
+
+<img src='./misc/case_pinkyless.gif'>
 
 | Part            | Size        | Length | Qty | Aliexpress                                                      |
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
 | Standoffs       | M2          | 6mm    | 8   | [2.46$ / 10](https://aliexpress.com/item/1005001696530309.html) |
 | Screws          | M2          | 5mm    | 16  | [1.14$ / 25](https://aliexpress.com/item/1005003106313122.html) |
-
-<details>
-    <summary>Explode View (GIF)</summary>
-
-![Acrylic Pinkyless Case](https://github.com/Ladniy/jiran-ble-lite/blob/main/images/case_pinkyless_acrylic/explode_view.gif)
-
-</details>
 
 * Additional:
   * Bumpones as legs: [black](https://aliexpress.com/item/32912066603.html) or [clear](https://aliexpress.com/item/32680543746.html)
