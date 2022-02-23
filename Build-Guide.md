@@ -73,7 +73,7 @@ But you can assemble case with any other material, examples below.
 
 ![FR-4](https://i.imgur.com/3L7pVau.png)
 
-<img src='./misc/case_fr-4.gif'>
+<img src='https://github.com/Ladniy/jiran-ble-lite/blob/main/misc/case_fr-4.gif'>
 
 FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
@@ -86,7 +86,7 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
 ![Acrylic](https://i.imgur.com/jQzjYj8.png)
 
-<img src='./misc/case_acrylic.gif'>
+<img src='https://github.com/Ladniy/jiran-ble-lite/blob/main/misc/case_acrylic.gif'>
 
 | Part            | Size        | Length | Qty | Aliexpress                                                      |
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
@@ -97,7 +97,7 @@ FR-4 case, as well as the PCB, have cutoffs for breaking off pinky-key.
 
 ![Acrylic Pinkyless](https://i.imgur.com/48FTO3Z.png)
 
-<img src='./misc/case_pinkyless.gif'>
+<img src='https://github.com/Ladniy/jiran-ble-lite/blob/main/misc/case_pinkyless.gif'>
 
 | Part            | Size        | Length | Qty | Aliexpress                                                      |
 | --------------- | ----------- | ------ | --- | --------------------------------------------------------------- |
