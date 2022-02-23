@@ -19,10 +19,6 @@ Jiran BLE **Lite** - is a bluetooth version of [Jiran keyboard](https://github.c
 
 ## PCB Renders
 
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/top_view.png"/>
-
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/bottom_view.png"/>
-
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/top_view_components.png"/>
-
-<img src="https://github.com/Ladniy/jiran-ble-lite/blob/main/images/pcb_renders/bottom_view_components.png"/>
+<img src="https://i.imgur.com/Zyb5OxJ.png" />
+<img src="https://i.imgur.com/https://i.imgur.com/bEY0Pia.png" />
+<img src="https://i.imgur.com/5ktMFvC.png" />
