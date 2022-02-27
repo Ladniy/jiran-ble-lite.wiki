@@ -20,42 +20,35 @@ And download [J-Flash project](https://github.com/Ladniy/jiran-ble-lite/releases
   * You can connect only SWC and SWD pins, in this case, power PCB via USB-C **(please, make sure that battery not installed and power switch in OFF positon)**.
 * Connect programmer to PC via USB cable.
 * Open JFlash.
-* Choose "Open recent project" and choose project, that you download earlier.
-* Click "Start J-Flash"
+* Choose **Open recent project** and choose project file, that you download earlier.
+* Click **Start J-Flash**
 
 **After that:**
 
-Connect to controller: Target --> Connect (**make sure that connect between programmer and PCB is stable, hold wires tight in PCB!**)
-
-After succesfull connect: Target --> Disconnect
+* Connect to controller: Target --> Connect (**make sure that connect between programmer and PCB is stable, hold wires tight in PCB!**)
+* After succesfull connect: Target --> Disconnect
 
 ### Bootloader
 
-Download standart [Adafruit nRF52 bootlader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex)
+Download [Adafruit nRF52 bootlader](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.11/pca10056_bootloader-0.2.11_s140_6.1.1.hex)
 
 Move bootlader hex file into root directory (as example: C: disk for windows)
 
-Open JFlashLite, select NRF52840_XXAA if it doesn't
-
 <img src="https://i.imgur.com/kco8mwP.png"/>
 
-Select bootloader and press Program Device, wait for flashing.
+* Open JFlashLite, select NRF52840_XXAA if it doesn't at program start.
+* Select bootloader and press Program Device, wait for flashing.
 
 ## Flashing Firmware
 
-After flashing controller you need to download ZMK firmware files:
+* After flashing controller you need to download ZMK firmware files:
+  * [ZMK firmware](https://github.com/Ladniy/jiran-ble-lite/releases/download/v1.1.1/software.zip)
+* Extract archive, move files from groupbuy-release to a directory of your choice
+* Connect *only* left half PCB through USB Type-C, push reset button twice
+* Move jiran_ble_lite_left.uf2 file into opened explorer window (just like moving files to a USB flash drive)
+* Do same step with right halve (make sure, that you moving jiran_ble_right_left.uf2 file)
 
-* [ZMK firmware](https://github.com/Ladniy/jiran-ble-lite/releases/download/v1.1.1/software.zip)
-
-Extract archive, move files from groupbuy-release to a directory of your choice
-
-Connect *only* left half PCB through USB Type-C, push reset button twice
-
-Move jiran_ble_lite_left.uf2 file into opened explorer window (just like moving files to a USB flash drive)
-
-Do same step with right halve (make sure, that you moving jiran_ble_right_left.uf2 file)
-
-After this you can freely connect your Jiran keyboard to PC!
+**After this you can freely connect your Jiran keyboard to PC!**
 
 ## References
 
