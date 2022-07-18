@@ -10,6 +10,8 @@ Please read this page with particular attention!
 | Diode           | 58  | SOD-123  | 1N5819      | [0.99$ / 100](https://www.aliexpress.com/item/32849879904.html) |
 | Resistor        | 2   | SMD 0603 | 100k        | [0.48$ / 100](https://aliexpress.com/item/32847135098.html)     |
 | Resistor        | 4   | SMD 0603 | 5.1k        | [0.48$ / 100](https://aliexpress.com/item/32847135098.html)     |
+| Resistor        | 2   | SMD 0603 | 820k        | [0.48$ / 100](https://aliexpress.com/item/32847135098.html)     |
+| Resistor        | 2   | SMD 0603 | 2M          | [0.48$ / 100](https://aliexpress.com/item/32847135098.html)     |
 | P-MOSFET        | 2   | SOT-23   | AO3407      | [1.15$ / 50](https://www.aliexpress.com/item/32491247912.html)  |
 | VCC Regulator   | 2   | SOT-23-5 | AP2112K     | [0.82$ / 10](https://aliexpress.com/item/32884059737.html)      |
 | USB Connector   | 2   | SMD      | 1.6mm       | [1.17$ / 10](https://aliexpress.com/item/32998900371.html)      |
@@ -48,12 +50,9 @@ External Charger examples:
 
 **Please note that regular 18650 batteries do not have over discharge protection!**
 
-Therefore, you have two options:
+Therefore, you have option to charge a regular 18650 battery every 5 months (depends on the battery capacity, use the ZMK power profiler for calculate discharge time)
 
-* Charge a regular 18650 battery every 5 months (depends on the battery capacity, use the ZMK power profiler for calculate timing);
-
-* Use 18650 with discharge protection. Those batteries are about 5 mm longer and have a side wire (may be hidden);
-  * [LiitoKala NCR18650B](https://aliexpress.com/item/32807032859.html)
+**18650 with DISCHARGE PROTECTION does not support by default!**
 
 ### Wrap
 
