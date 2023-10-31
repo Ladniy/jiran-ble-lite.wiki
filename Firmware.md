@@ -52,7 +52,7 @@ Use the instructions described in these repositories
 ## Flashing Firmware
 
 * After flashing controller you need to download ZMK firmware files:
-  * [ZMK firmware](https://github.com/Ladniy/jiran-ble-lite/releases/download/v1.1.3/software.zip)
+  * [ZMK firmware](https://github.com/Ladniy/jiran-ble-lite/releases/download/v1.1.3/Firmware.zip)
 * Extract archive, move files from groupbuy-release to a directory of your choice
 * Connect *only* left half PCB through USB Type-C, push reset button twice
 * Move jiran_ble_lite_left.uf2 file into opened explorer window (just like moving files to a USB flash drive)
